@@ -1,0 +1,46 @@
+/* p::first-line{
+  background-color: blue;
+  color: yellow;
+} */
+
+input:focus {
+  border: 2px solid blue;
+}
+
+
+p:hover::first-line {
+  background-color: blue;
+  color: yellow;
+}
+
+p:hover {
+  cursor: grab;
+}
+
+p:active {
+  background-color: red;
+  color: yellow;
+  cursor: grabbing;
+}
+
+
+a:link {
+  background-color: black;
+  color: white;
+}
+
+a:hover:link {
+  color: black;
+  background-color: white;
+}
+
+a:visited {
+  background-color: red;
+  color: yellow;
+}
+
+
+a:hover:visited {
+  color: red;
+  background-color: yellow;
+}

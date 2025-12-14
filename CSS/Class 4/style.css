@@ -1,0 +1,22 @@
+/* div {
+  width: 100px;
+  height: 100px;
+  background-color: red;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+div:hover {
+  border-radius: 10%;
+}
+
+img {
+  width: 100%;
+  height: 100%;
+}
+   */
+
+   p {
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQX1HkssAa4Tm9njG221NGROUoTOi3it0o4qQ&s);
+    background-size: 10px;
+   }

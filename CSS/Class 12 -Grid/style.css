@@ -1,0 +1,37 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#pappa {
+  width: 100vw;
+  height: 650px;
+  border: 2px solid black;
+  padding: 50px;
+  display: grid;
+  grid-template-columns: 110px 350px auto auto auto auto;
+}
+
+.bachay {
+  width: 100px;
+  height: 100px;
+  border: 2px solid red;
+}
+
+#one {
+  background-color: red;
+}
+#two {
+  background-color: green;
+
+}
+#three {
+  background-color: blue;
+}
+#four {
+  background-color: yellow;
+}
+#five {
+  background-color: purple;
+}

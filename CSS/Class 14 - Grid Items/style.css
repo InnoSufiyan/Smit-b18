@@ -1,0 +1,50 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+}
+
+#pappa {
+  border: 10px solid black;
+  width: 80vw;
+  height: 80vh;
+  display: grid;
+  grid-template-columns: auto auto auto;
+  /* grid-template-areas: 'sufiyan jawad jawad' 'sufiyan jawad jawad' 'sufiyan usman .' '. usman .' 'izyan izyan izyan' '. hassan hassan' 'junaid junaid junaid'; */
+}
+
+.childrens {
+  border: 2px solid blue;
+  font-size: 80px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#one {
+  width: 100px;
+  height: 100px;
+  /* justify-self: right;
+  align-self: self-end; */
+  place-self: center center;
+}
+
+#five {
+  order: -1;
+}
+
+#four {
+  order: 2;
+}
+
+#three {
+  order: 999;
+}
