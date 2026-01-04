@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animations</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    #box2 {
+      height: 100px;
+      width: 100px;
+      background-color: pink;
+      animation-name: colorAnimation;
+      animation-duration: 10s;
+      margin: auto auto;
+    }
+
+    @keyframes colorAnimation {
+      0% {
+        background-color: blue;
+      }
+
+      10% {
+        background-color: yellow;
+      }
+
+      30% {
+        background-color: red;
+      }
+
+      60% {
+        background-color: green;
+      }
+
+      100% {
+        background-color: black;
+      }
+    }
+
+    #box {
+      height: 800px;
+      width: 500px;
+      /* transform: translateX(600px); */
+      /* transform: translate(0px, 0px) scale(3) skew(0deg); */
+      /* transform-origin: bottom;
+      transition: 2s; */
+
+      /* Animation */
+      animation-name: motaAdmiAnimation;
+      animation-duration: 5s;
+      animation-delay: 3s;
+    }
+
+    @keyframes motaAdmiAnimation {
+      0% {
+        transform: rotate(0deg);
+      }
+
+      50% {
+        transform: rotate(-3600deg);
+      }
+
+      100% {
+        transform: rotate(3600deg);
+      }
+    }
+
+    #box img {
+      width: 100%;
+      height: 100%;
+    }
+
+    #box:hover {
+      /* transform: translate(100px, 500px); */
+      /* transform: rotate(3600deg); */
+      /* transform: translate(300px, 300px) scale(0, 0) skew(30deg); */
+      /* transform: translateX(600px) scale(0); */
+    }
+
+    .boxes {
+      width: 200px;
+      height: 100px;
+      border: 2px solid black;
+      animation-name: boxAnimation;
+      animation-duration: 2s;
+      /* animation-iteration-count: infinite; */
+      animation-direction: alternate;
+      animation-fill-mode: forwards;
+      font-size: 50px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    #one {
+      /* animation-delay: 0.5s; */
+      animation-timing-function: ease;
+    }
+
+    #two {
+      /* animation-delay: 1s; */
+      animation-timing-function: linear;
+    }
+
+    #three {
+      /* animation-delay: 1.5s; */
+      animation-timing-function: ease-in;
+    }
+
+    #four {
+      /* animation-delay: 2s; */
+      animation-timing-function: ease-out;
+    }
+
+    #five {
+      /* animation-delay: 2.5s; */
+      animation-timing-function: ease-in-out;
+    }
+
+    @keyframes boxAnimation {
+      0% {
+        transform: translateX(300px);
+      }
+
+      100% {
+        transform: translateX(1200px);
+      }
+    }
+/* 
+    body {
+      background-color: black;
+      height: 100vh;
+      width: 100vw;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    } */
+
+    #fan {
+      height: 500px;
+      width: 500px;
+      background-image: url(./assets/fan.png);
+      background-repeat: no-repeat;
+      background-size: contain;
+      animation: fanAnimation 2s ease-in-out infinite;
+    }
+
+    /* @keyframes fanAnimation {
+      0% {
+        transform: rotate(0deg);
+      }
+      100% {
+        transform: rotate(720deg);
+      }
+    } */
+  </style>
+</head>
+
+<body>
+  <!-- <div id="box">
+    <img src="./assets/fatman.png" alt="">
+  </div> -->
+  <!-- <div id="box2">
+
+  </div> -->
+
+  <div class="boxes" id="one">one</div>
+  <div class="boxes" id="two">two</div>
+  <div class="boxes" id="three">three</div>
+  <div class="boxes" id="four">four</div>
+  <div class="boxes" id="five">five</div>
+
+  <!-- <div id="fan"></div> -->
+</body>
+
+</html>

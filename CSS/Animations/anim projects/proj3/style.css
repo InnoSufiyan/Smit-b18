@@ -1,0 +1,69 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100vw;
+  height: 100vh;
+  background-color: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+p {
+  padding: 10px 20px;
+  color: white;
+  border: 2px solid white;
+  transition: all 0.5s;
+  position: relative;
+  overflow: hidden;
+}
+
+span {
+  visibility: hidden;
+  position: relative;
+}
+
+span::after {
+  content: 'S';
+  position: absolute;
+  visibility: visible;
+  left: -20px;
+  bottom: -20px;
+  font-size: 50px;
+  transform: rotate(0deg) scale(0);
+  transition: all 0.5s;
+}
+
+p::after {
+  content: '';
+  background-color: yellow;
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  transform: rotate(90deg);
+  transform-origin: bottom left;
+  z-index: -1;
+  transition: all 0.5s;
+}
+
+p:hover span::after {
+  transform: rotate(-40deg) scale(1);
+  color: black;
+}
+
+p:hover {
+  scale: 1.1;
+  padding: 15px 30px 15px 50px;
+  color: black;
+  letter-spacing: 3px;
+}
+
+p:hover::after {
+    transform: rotate(0deg);
+}

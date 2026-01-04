@@ -1,0 +1,47 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: black;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+p {
+  color: white;
+  border: 2px solid white;
+  padding: 10px 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+p::after {
+  content: '';
+  height: 100%;
+  width: 100%;
+  background-color: yellow;
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform-origin: bottom left;
+  transform: rotate(90deg);
+  z-index: -1;
+  transition: all 1s;
+  /* opacity: 0; */
+}
+
+p:hover {
+  /* background-color: yellow; */
+  color: black;
+}
+
+p:hover::after {
+  transform: rotate(0deg);
+  /* opacity: 1; */
+}

@@ -1,0 +1,76 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: black;
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+ul {
+  display: flex;
+  gap: 95px;
+}
+
+li {
+  background-color: white;
+  width: 5px;
+  height: 400px;
+  position: relative;
+}
+
+li::after {
+  content: '';
+  height: 100px;
+  width: 100px;
+  border-radius: 50%;
+  background-color: white;
+  position: absolute;
+  bottom: 0;
+  transform: translateX(-50px);
+}
+
+li:nth-child(1) {
+  transform-origin: top;
+  animation: leftPendulum 2s linear infinite alternate;
+}
+li:nth-child(6) {
+  transform-origin: top;
+  animation: rightPendulum 2s linear infinite alternate;
+  animation-delay: 2s;
+}
+
+@keyframes leftPendulum {
+  0% {
+    transform: rotate(45deg);
+    transform-origin: top;
+  }
+
+  50% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes rightPendulum {
+  0% {
+    transform: rotate(-45deg);
+    transform-origin: top;
+  }
+
+  50% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(0deg);
+  }
+}

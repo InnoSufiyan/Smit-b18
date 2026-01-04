@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap demo</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65" crossorigin="anonymous">
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <div class="container text-center">
+    <div class="row">
+      <div class="col text-white">
+        Column
+      </div>
+      <div class="col text-white">
+        Column
+      </div>
+      <div class="col text-white">
+        Column
+      </div>
+      <div class="col text-white">
+        Column
+      </div>
+    </div>
+  </div>
+
+  <nav class="navbar navbar-expand-lg bg-light">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#">Navbar</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#">Link</a>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Dropdown
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#">Action</a></li>
+              <li><a class="dropdown-item" href="#">Another action</a></li>
+              <li>
+                <hr class="dropdown-divider">
+              </li>
+              <li><a class="dropdown-item" href="#">Something else here</a></li>
+            </ul>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link disabled">Disabled</a>
+          </li>
+        </ul>
+        <form class="d-flex" role="search">
+          <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+          <button class="btn btn-outline-success" type="submit">Search</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <div class="card" style="width: 18rem;">
+    <img
+      src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxMTEhUTExMWFhUXFxcWFxgXFRUXFxUXFxcWFhcVFxUYHSggGBolHRUVITEhJSkrLi4uFx8zODMtNygtLisBCgoKDg0OGhAQGy0lICYtLTUyKy0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLf/AABEIAOEA4QMBIgACEQEDEQH/xAAcAAACAgMBAQAAAAAAAAAAAAAEBQMGAAECBwj/xABDEAABAwIEAwUEBggFBQEBAAABAAIRAyEEBRIxQVFhBhMicYEykaGxFCNCUsHRBxUzYnOC4fBykqKy8TVDU7PCYzT/xAAZAQACAwEAAAAAAAAAAAAAAAADBAABAgX/xAAsEQACAgEEAQMEAgEFAAAAAAAAAQIRAwQSITEiE0FRIzIzYXGBwQUUQlKR/9oADAMBAAIRAxEAPwD0iq0kQDC4p5YN5k81ldjtwtCs4brnYeFucbN5acqujYy8t9kx5omriIET5lDd4StCnqsqea3txqrNLFtW6TujlpDuKkNttlN9B0iyhcIWc8JY417EwZI5JX7/AAR1dkNVxDWNk2ClxVcMbJ2S7MaHe0/CsYuVyPwiG4ZgaJB3upG0xOriqq3H1qZAf7Isn/0waNc2RHFm5Y2g2vSBEl1gu8O9pFtlUn5hWqkhmxsnuW0+6pgP3V9dklicVyzjMcQJLAI6qq1G+MjqrHi6of4xwVfxD/ESjR6GdOqNd4RYEjyXBc4CJI96YZPhC94JHh/FNc8y8FoLW3HJU5K6CSyRU9pV2BWDK64Y0SJn8Ul0Qm+DggHktexWdXGiwVHMDdUAIGk4bjipn1WVKZDd4hVdlepSeA4+GYS0o2L44WmWQlo32Q2GxjS8hvBLM4xBdDWndE4HLXU2Ei5IWEqNbVXILmw8buoSPhCa41ztJncG6Fyik11QBwsjp0g8Hti2FYnLGiiCPa3nmlDWQrk2qwksAmBsqrjmEVSNJAJsqhL5KxTvhjLB4kUyHESDYovOcF3rQ5h229UrpvDXNnYG6dtx7dDj9kfJZk2naAytO0Vv9WVuR96xNv1xS5n3FYq3yCepP4Lq0qV5ELghYrU5Y90Ti7FkqTA64cfC3/hS4drmkWRmHYAJQ2IxMHdE2wxxTfYK5zk6dI3iaznWCjLCBfddUKl5UtQyg5HGcG32FhGUcir7aFuYxp8WyHwONY7bYKfO2/VOVf7P1A12kjfZVjj42dCEN0Gw/MmsqgtESkDRUP1U+ittHCMa4kcd1KcBTDpDfVFi67NxyqPADllJlINaYlMMfjKbR4ouFy/DMJBI22SHP6up2kDZUl7FKPqTBMyzalRa5z50k2A393JU6v2pYSA20k7gujzAjmPjyS/tjmOqs5pEaAGjntMg+u6rWFwVd8vY1zgDwCchBVyK5tTNTcYcDjEZ45ziHXdJAJc6BvBA2btpt1Pn2zPKjBDKrmt2jU8C41bg234ear9PCVXPI0nVuRF1HXpOG4PGfcB+CLwJtyfLLrhO0zwzS4y4bF9yZtc8SCI9PJW3Ic6ZVpwHAVIkjnzLZ4LxmpWJtc/8g/gj8lxFQVGFpII2MxJ5LMopoPi1E4tJu0e+YPEMawAe1xQeahtVpA3CV5fX1FryImJVioUKerVzXOyKpHVaUfIRZbSI8ZBJFoTfG5i5tKQEW9rW8BCUZwS+Gs2VXbJe9qwXD1Q53jsHJzhcCylJFxvKW5SGag2oJTqoNMabjkryySSKm+aQrweLYa7hp3i/VNM0phrQdOp22ygw1Aa3uDQOXmiaZNQTMEIe6mDn3aKdiaZAJIgk7ckwyNzXMcx3D3QualTU9wqC7SsqNGlz2GJCPJWgzfFMN+gU+bfesSL9aHl8ViFtfyZ2S+T1CuFEiaxEIWpIFlvUpb+DkafiHIS27VHSwIJlwUNGvG6KGLkWR45YKt65QGWJyva+GRPpBtgtFaeCVt1OBCVypyTmug+OSi1j9wPHnwGUgo1muM7EJ1mo+rd5Kl5aCXG+yvTyuJ0ccLi2OMNjg15a4wOacnECJnw80mJYBqcJXP63YbFvh5f0RHF+xrZu6RNUx2uoGtNuJXdWqxvUlQt0e0BBOyX42dUcVuKpG1BSdLgqPbjLRWxtBrBBqNhx8jv7pV+y7LqdCiKdNkADfiespXjsO2jVGIqidFMBgHFzi7V8APelh7fgvDHUn0xMAuaY85hb3MRlGO9jz6Axri4MEu3MXSDPcgZUMts75qXPO1/cgQ0uJ2A3KVYPtVVqXdQhvMuv7lG75RdJcMqmb4B9J+nSJ580ra9wM7cwvQ82wLMSA5jyHDh+BVXzLA6H6XCCPjPFFhNPgWyY65PQ+yOLa/CU9XtXEnoSmeExel+hx6Aqs9n2EUaYG1/mVYBWa0SRJSuXls62KPgv4DsyxcCOexQNXEaQOa3Tx+uxCCxrhI5LMVXYRQ5pjHJ3DvZdxFk/IvKEyzC0w0OFxCKZYk7jghyqXYvN3LghAbqJbvxUtau3T4RdaYwAki0qEsDX3NysxozVlbzNrmlzoMlD5c47nbYp72kxADQBHiEFV7BHwuCOnwNRTcLGH0GmsQX0lyxWY2yPTCItyWyh6DybxZSvclmn0zmRaatHbWtNitnCxcLrDUwLu3UlavNk62ljqfYqotzuHRADBWqr5WPBNgtVGEbpFxn6b+BlSj6iXuLM5nuyqfgLPV1zQfVlUXvIdPVF068WdPT8xaGpb7QUQypwaHJhgaAqgGU2cwHwSiuVdFeptdIQuElvRLMe/wARTvMKYpDdV9ztRWlyGwq+QrHYGtiMP4XQ8Cx3hVLC9n8RUqEOc4gEadTQIHEGB4jMQeivXZ3GaRUE7Oj/AEtsucd2ipU3yfs3sJl19yNtlpUrEckW5uhD2oyRrqgYw6SGhs9Y3VbfkFYFzRrIIAb4pDCNyB/e6d1s+p1nkse4vDrDSYI4jVEJ+zNGuaIiVSdWVKF0I8tyd9FsvcT6QlfaNjS5jjyM9QOCsGNzCQZNgqlh8Ua+IDW8iIFyRxjrdZhdtoqdUkyyZG+pUaA0amNDQwNZZtzOwm9jdOamBqbFjwDza78kb2fxP0SmaYJEmYABIGwk8/zVgwmdyR4z/MPyRY4LVtklrtj2xXRTn4Q07c0tx5henYksqWfSa/qAJHkRdIMy7IMqSaNQtP3X3b5BwuPUFU8MkHw6/HJ+fALkzJw8tN4S7DZ4W/VvH2on5Jxk+R4iiDqaY/dIcPOyF7QZYHNJAh2+yVkqdMMpY3Jq7CMbjtLJ6WSjCV31agcdggfpTqgbTP2YnyVpyqkxrS22yp+PBqSWOPIg7QZgDDI9UuwFYao5ontQxmtpZxmUto4SoXNIaYnfgiR+0NBL0xr9HWJl9BqLFncgXJe67AAhgVNjX3hDypqZ/U4OJp41AJw9IvMTZTVcvjYldYZ2hqzD4qZk3TMYY40pdsFKUnbQOLFarulbxVUE2UMpPNKrhHoPijdSfYDnLvq3eSq+UZaysCS6L7KzZuwmmQhMly9opgxDleF+LY9Ce2DoMwWBbSbA96WUqrTiD4rQnD6n2SEpZlre/LotCvcn0XD33DLHZc2oz8UrbkFDjVe0/wCEQSeE3To15GkW68uq01gc51RsERpYbQHH2iHTECDtzTGDbKxXJnyYuE6PLq+YDD4rE4cOMawWl1iZby9yUUK76pr0zqjVDtIBniBqPyCJ/Svlwo4kVdQJc0To4RaTc3iPcqlgc6qMBaHQHmZ5HqjyxU7QGOe1Uh5hcOcN4294CbeJm+/Df/hd5dmNTvHa/CI1XETfkkNLMqpeO8qmPTb0ChzbNdREO2kSsSxtugqzRStDjNM/A1NCF7H1wcXTc6dI30uDCCbAhx6qsOJcrJ2Mhjw9xDfE0SYgAmJvYRZFjBRVC8sjk7PZZZMFjoiZD2unqDuf6ouhTYCCN4t5j5Dr1SMV6jnBrKgMTL3QGAHhJN7Jrl1OlSP7Zjju4AjTqtx5xO3qt2CoZNxcTDII5kX2vw6+5GZVmD6gJNMtaPtOPx2280sbi2GZqWJ8OqAQDsABci4uh6uONrui4guMW4FplodZZ3Eos5zCNm6ucRyJ5/3K7djzGqNTNnfebztEHfmkFPHOc1p1hs/Zc4WN72F9ucXCIp5g1g1l7S28sDmOJ2HODxNua1aK5D61WmQXCnTcLgktZ6X/ADQVGq1wAbhqYJbLiAzTyJJa75SpKVek4eI8iIh0Wm7WgxAHGYXTWG8Bzmu5NMiD9yNjPBZ2xfJrfJe4LjcFhXN1PoMLRGohzxG3lO6HqVKTWBjKTWtcCWyXEiNPGTNiUY2v4p8endziC0WcPZlt3Wi3VA48tLgZbJc4kNIOkOjksZFFLoJDLN8WyLvBzW1z3Deaxcb1P0dXa/ke1qkuJXFNxK4pMJMBMH0QGo+LE8ylNnOyT9NqKJcM7U2EPXoEGyjpVtJst9457kZZoTioSXIKWOUW5J8GMpkmF0+npMKQ0XC4UNRxJus5IbIU1zZeKW/Jaft0DY90NJUOX4gFoRb2Ai6hIa0WgKsf2jqpqju0rgAat7rMPTgSVttIatSjpdFnZY0gg8QQUobhTSbUZTqVIYTpGuQLTy6ptVpyZCTZ/n1DDhwfUAeSTpbBebAAEcNuK2o+PgYlW5bjy/txjXvb3b3zBNidjK8/eS09E9zzHa3u1N42HHzJSSpSM32T+OLUeRLI03aIXViuRdSNYL8F0DAHNbBndDp8VasjczQ9rwIe0tIHI2VcoNHK6Oo40MMzJ6bA9VmXPBuPHJ6FgWMrX7xzSfs96QLfdBNkxpdngDq11OnjdC8/a46ZcfEbyD8E7wOa16RHd1XaSPZPiHxSuTSzlzGQ1j1MFw4lwGSMixfPPW4zO8+a3+pGTHjvvL3nbjCU4TtQYHeU5ixLCCY5FhufQp3hc9ovHhfB+66R8xPunzSU8OaHdjcMmGXVAuIyNmo+0Z/edPzspGZJRESCT0c63LjvdTuqEnUZFttzHVx/NaZibbgmdpNz6G6X3S+RjZFrojblFMOsXSNiHGeZuCpquCAB9o8LF3zmVtlaHCD19mwPpuiS86YEuN7mwv0Woyk/cy4xXshViMBqbefPUZt6rfZ/BBgNT7ziOsNgG56lGilbxkeWw/qiMJhx3VPkS8AcvEExhu3fwK56SSXyTT0W1P3QWKqj8B7DGVtKkaXvQjJJ2smVPGAN2us4Eq+q2kc/Jbf0yM0XDcLrD1NLpK6q4wmwC7OGJE8UZYYSe7F2jG+S4ye4TicaIgIEvlcN3uu6pvZDzZJTg5SfT6NY4KMqX/pzUqhoulWbtc5ngRWYNBbfZdYWqw2BkBZwTtDsfHyEtHOiIa8RwROY9o6NEXdqd91tzPU7BVLtxnlNtQUqUap8ZHAj7I/FUjEZo5zi2n7XF52b0HVdDHp93LAajUQuoLkt3aDtlVI0l/dg7Mp+27zdw9FVRU8JqvED7Ld5PMncqDC0LySSeLnXP9AucW/WYHsiwTkYKKpCEpuTtgtTBd43W43/AASms8aHN4tMDrJT9+yS4qnDtWkO5gz8OXmqkikyHBYB7zsVFUp+Iidtyi8LmVVoIBBBBAnccN+nVc1MKW022u8k/wAoj8SELyvkJxXADc8YCYYKmwbn4KKnh0QyiipAxqzEsFhfzUzse6xAhLGMHNGtokttdbRQTSzB5MmFP+srx/x7kje4harVrW4j+ishZ8PnJB3sOHBWfLMwbWbsA5t4M++RwXmTa0W6XTLAZi6mdTTcfLklM+mhkXC5GcOpljfL4PU8PU072J4QSNuhWq+JBsSY2sA0eQN0lyzGiswObNr2NgTzIBMIqtUJFiTI2vBvzNx/RcaVxdM6qalyTVnaGmIvEESRPX4ppmIczD09HtBoNurmk2SHEPOlpmQHCwuDO19uBsrVWcA1k7aBv5JjTdSYDPxOH8lV/XFfl8FieeDosU3L4Ht8f+pccPQGgW4JXVNyjsDXIbpcIQ2Lo3kLerTyYk4nC0/hkaZvANl4T7TZJMvhplxHS4RDs4EwBKJpZww4lvdWVnhLJPxRFmTYcg9aIzDEh0Qgyufq2vUddDenT2KyDN3/AFZVOxuffRsPUv8AWP8ADT43NtXkN/crhjiNJleL9qszFbEOLfYY4Mb5AGT6lM/6fjU07+Q2bMseKvdgOLrS/fg71Jjjz3WYGnDQgMbUuPMfkpDi9IDQJdy5BdpHHGlSqT4R6/kt02FA06jmjU8hoQ9TOeDRKuyDmoyyCq0wgBj6h4LsVahVWQ03DN1+yTPLnsmme0NLqbPu02+hcSflC4yilNRur7wFvU/gp86OvEVSDbUWjoGwz/5VV5G/+IqgLYc3mpjSUT6Y5LZg25nIz5LhlYsNih3sHAkFcuxB2d7/AM1TZA5+Ka/ezvgUFWt5SPmoq0Qh3VTELNl0Ftqz8PzRNOqgafBTalCixdm8zNMgT4XQHAzHQnylXttVn3g4wDDRpEHaSZkX5LyzClW7JcWXt02lvO3hvfkudrcXG9HQ0eXnYywis1xghgh7YtB34EbhWnNaPeDTP2QqnRw81GEm07DbcRx89lY87xBYzU3p+KFp79OQbN+aCQu/VB5n3rFz+uG/eWIe1j1zLS8w4h0thoaHM5DcNPDldS067QC1s2EnWZJmwtO0m9+CQYuoS5rWPiXCdidIFzMSTMn1RtCm0nSC4gXjRF531b/FPRyKXRwpQcewujh+8xLA4mWsc6BMXgb/AIeSZ4jLw0SlGUYo/SwT7IpuF99x79t0zzLMNXhbshZZYowbl2WozlKNdARW3I7A4OblC5g2HQufk07ji3sYx6jfl2Lor3a7Me5w7nfaPhb5n8hJXhzHy0nmSfjKvXbvNe9qlrTLKctHn9o+8R6KhUD4SurocXp4+e2A1OTdKvg1inyh6WIIJM3J35LdQqOhp+1JvsOPqmxcJDXVTLiY4BHUsMBwWsO7/wDMAdXXUjsR0WkUStphbdUAQ3frO8/dlSyDPI6jXVmAAlxcNo0gWuZFzv8ABB4lhc9xndzj73Eph2Xf9e3zM/6Uqa/is3ybf2o33J5qNzDwcV06oVz3oWrMENVx+0J6hDvPK4+IRb44IWrT5WKosFLvd8lxKkePQqErJAum66mp/wBUJTKLYVZAygU1yXEhlRrjtN/IpOworDKpRUk0y4ycWmj0jVJpASAHg7fvCPT806zwy0DmY+BVZ7M4o1KVN0zFRrHDjuCJ6RCf9oH/AFbTyI+S5+KO2Ek/k6Le7NjaEf6p/uFil+m+axWdG5heEraqovG/+0nZWlmqIAdYWIJ3PDoPyVSyqmTXpajpLSb8PZNj0VuY5xIbEbAuMEiQTA+KDo14f2c3Wvz/AKB67/rWEiHaCDAjZ10XhngOvsgcaR3zANg1wHWDclFYanqlByqX+48SeKwLd0WelimabEKidu88FJh0nxvlrenN3pI9SE2a28cOPJeP5/nAxdao9plodpZy0AwCPPf1TkHLUVuVJClRwt7XbYqr1OCTTGodUxxFt0qrOv5roAQeqVvCugyuXos5e5tBtc7PeWgcoG58zPuVWWk30EU6084UnfUxuUC6o6zRuicPloN3FWUTtx9Ll8EQK7SJEBctwrW7BROwhN5gclood9mGN7wO1SQHuIvZoEzPp8UrYwNaC48E3ylgZh8Q/b6rT6vMf/SrGIqF5tssLthJdInrY9o2EoKrjSeCmZhQN1tzBwVmARtb0WnPIUlSlPBRXFjsoQ5LpUTlI4KMhUQ6puTBgiEuZumVMyJmytEO2vRT6mhv7x2HIHiUJRxjATaY2J/JSsFNxk1PfKshZOxONLagp8H3/maCQr3mVUOp0+v5LzTBua1zX0nglhB/vzV5x1eaGHLbyZ9CEvmjSbGtK7yxRB3CxMO5P3SsSu47m4lyStNdkXkmduTrKytaTqcGjSLWnedyZjcnbmqjklACqwA+1I97XK0OrP0gAgMGwjfzJQtI/Cjl6xfU4N4Oi6pWBIgBjonlzj3IvLhFUtXHZ4TWf0ZHv07KDNsybh3vqu2aCY5ngPUwPVEnBJxn+xe3JOH6Af0idoaGFoVaGonEVaZa1rLua18tLyfs2mJXhFTHFtgwNAtzNlb8xecRVfWrQX1DqI4DkPICB6JXicIwCAwDyAXRSSXAnGNFdr4pzuNkO5/NHYzDgbWQL1GaJMJQNSoym3d7msHm4gD5r0Lt1lRoUWU6Y+raWNk7DSDBPKT8Uq/RTlHfYzvT7NBuv+d0tYP9x/lC9T7QFjcPXc8iBSfI82kAe+EtlnWRId08fpyfyeHUMI8cvNECgeZlB4fWy4Mjl+SPpYkP2dB5cU0JGmvcN1Lhx3j2t1RqcAbbAm590qN9I85TLs1htWIbA9hrnnraB8XA+iuyJWw/M8MKWGeySdVRl3ACw8UfBV1jBwVj7XVg2mxrju8u6nS0NiOpJPmSqo/EPdZjdI5ndUujc+wl7BxKDq4imOp6KF2FedzK6DGt3hXZgjfjTwb71E7FO5BSurN5Lh7wqIQB5WiV0YXJaqITYZkz1UL5BhE4II7HYMOa1w9rY9d7oe+pUE2+NiunRc7YWC2aXmfSEYzDPG1up/Lgpg4j2nj3iUUGAU6rm+yI98+9ep/o9zdtfDd28fWUjHo4ktPzHovNnO5EH0urR+jSuPpFRkRrpTfmxwI+Dne5A1P43QfTflieqd/0CxLe5dzWlyfXXwdj0v2KsncfpNAOtJcIP+Bw/NW7EEABpBDhY8QbcCSFxTwNJrgQwSNiQZ9CVmJDCfFuNjvHXzRMGaMI7WLajBPJPcibK6wbXMuuWv22DREX5/kqH2vzzvqrmtP1YP8AmI4+SI7e5qMMykC6NYeJaPsnTrPUm3vVEbmVF5tUIPW34LoYYqXk/wChHL4ul3Qc+slGYVnAhwJ5Ef0RrujpQmKZIITQuA4l0iUJgcI+tVZSZGp7g0SYEnmeSna610Z2SoziWv1BuiXAkgS4Cw+PwWJulZvHHdJI9i7H9n24KhoMEnxPftqdz6NA2VB7e9qW4hxo4cnup8T/APyEGwb+6DeePkrJ2jzY1MFWpA+I0yBpBJMeIj1AI9V5XQd4ZS2niptzbG9TJ41siTYN24K7fhg6+yip1eQXVSqXWFk2ImPxGiwdqW6GaVmGWEtO0gkeluGy5ZTA4LsPUIcYnG1qhDnnUQIBN4G/HzWNqu4rsvCje5QhpzzzUYpN3N1KHBcue0KyHJoBQmgFupiPuhQkkqiHRphc6VpoPBTjCvdsLc7AKiHGGdfeE07ougmYGwFvVDYTDht3Fs8ibIqq2dnnyB/JVtV2a3cUTOdbxQPNCVXD7zfxUFWgep+KFeOi0ZCHlvP3Kyfo+pl+LDhOmmxznHzGkD1J+BVVp0OJsF6f2GyoU8KHGz67pHPQ32R8S7+ZBzOoMNp1eRFn+kDqsU3chYubth8HY3P5GlaoNtR8r3P5oWrSebgt8yRMcoSbF5+0CGzqc0S7na4HJDVsU1tMPBcS92lkzH7zt7gJZq2a3UU39KzT3lC8tDXjjAMgn++irGQ4E1HHwzwHJeh5/lrazCxxO0g8nRY8iouy+WClSpyPENQceZ1EfgF0MGVPFsXaEM2FvLvfTAsL2Sc606T0lbxvYzFMbLQKreOmzx/Lx9FcKJjx8inNLGwQOaNCTj7mZYk0eA4jDnWWQRzkEEcwRwTHB0AzhIF/6KydtKIOIdWaBchrz+8ACDbmJ9wSRxILbRfb++kLObI5OjWHEoq2EHHvsWEiLTO4O0A7mJVexrO6d4SC10kHgbkbcOHvRWIxMXHAzHLa3vCXY92pwjjJ994HxWsCpgdS7M+kKWk+0nb5lBtpdPeYRVKk48QPSwTYodgPdwXYw712yhzqOPkY+S5fhB94/wCYqEIqha3d0nkEO7Eoj6OeZ+CmwWXGpUYwGNTg2eAniYVMgAKp6rNQ4/MK0Z/2Nfh3vDXCq1hhzr24THJJThI5egWtrXZARtUcG+8qehhXvuRpHz8gucLi2B3iad7cf9KaioHCyogI2ixvCeZO5/JaY9txcAog2HVDG+4ChDith/X1UQwp5FbZhn16raVJjnvNmtaCST5Bep9mf0M1yA/GYjuh/wCOlDn/AMz3eEHyBVOSXZaVnlWIhoifFx6KChTqP9gOPlK+k8v/AEb5ZRMjDh7vvVXOqGecOMD0CdtyvDts2k1vKAB8EvLMvYNHD8nh3YTsk2o8VMSSdJkUyDpJGxcT7Q6fNerjCU7a2i3skCInyTetgWx4QBPp8UK0M2cCBMTffkeiVnKUnyNY0orgh/VdPm7/ADD8lim/Vzeb/wDN/RYs+QTf+zzHJcJ3j3Az3epw02GrU6xDj7NhfyVsdk9Esa4QXNEhjSS5hkD2dRBBnhKqPZPNAGgEukEWDQ6ZBEGeEg3Vlx2Lp0wKo9oOGlrSIdyD9U+GZ25JrDCCjyKZsk3LsSZ3iHNkaQDY3tINwY2C4yioTQYdyXkW6vIldZnV78klv2HWJ2gjT6WdHRddnsKGsa6oS2mxr3OEEkQSLACeKXjBLI1EajNyxpsstKm1ri2JEA++fyXFGGlwN/EQJ5QCPmg+zWYUq7672630mFrQS0tuATN+Fwu8PjW9ziK2mWa3hrjtDQGmD0IKYozusq3aFoNGsYOoVQfMTHyKp2IebE777+QCcZTn7g+oKzO8o1CZEwYPI8Esx1AOeSwuDNmgxqgbTHFT0m2YeaKQDjqZFISbk3Ectr+qXsw87mE5OFB3k+Zlcuwg5JiENq5FMk9zFhoaeDvOQtNc3YuI8x+SP7hzfZPpwWaWn2mx5LYMgpUmnaoD0FvmVt7HfccR0j8F0/LqZ2cR6LdLLQP+6fQR+KhAR1aP+3H+IE/NEZdiKhqMcLgOaTwFiCmdHDNb/wBx58ypyWgKURHqGOwxD31ab26KzQ5kw5rTA1AjzlVzBdm2uxDjVp6hGsNnS1xJuLcviqczN61EzTqOiZ0lxI9yvHZDtS2s4ve1w0N8f3b2EcinMWbFLFsy9oBkx5VkcsPv8l1yrB0adMFlFlOeAY0JZ2hyvDYhnjaA7YPaAHA+Y3HRBZjjqlaThxMDabdEyrkUcPTY/wBsNBcebtz8VzGmvL2fR1I0/F9+55JnuVVMM/TUHhPsuHsuH4HopOy/Zt2OqaQ7u6bSO8qbxP2Wji4r0LtRghVoljwPEJbzBixHVZlGGbgcLSpaZdGt5jeo65+ED0Wcuo2x/ZmOmuX6JcjOGwOsYZjWANIfVN6jw3eXHYSNgiKPamuSCQZOzZ4KraKlcup02kMc4ku2AEzpnz4BMcXkVZk6HS53G9mx7I9brn7M2RWO3hhw6Lhl3aZjnBjnCfxTs1puvHcJhnUiQ4kOBmCd+qv+BzWabPzVQk+mXOC7iWUO4H0/JD1HDz5IH6beQZB2C13/AA43jmjbgO1hku+8ViDh/wB5bUslM8x/R/7dT+G7/c5FUP2w8j8ysWIsehbL9xOz9pX/AIbEbgPYrfwj+KxYs4/yMPH8SI/0Wf8ATK3+J3+1qDq/9Db5VP8A2uW1ibfYOH2lEpKYrFiOJe5g2WnLFihCFy4esWKEIyu2LFihCRy4ctLFCA+I2T/s3/8AyP8A4n4BYsQsv2hcH3l4/R1+zd/EPyCJ7Y7t/wATfmsWIup+zH/BjSfmy/z/AIN9ofapf3wTLPfZHkPkFixcrVdHVxdgHZ79lR83/wDsVor/ALIfxfxWLE5h/Gc/P97KD2m/bDyd80TlvstWLFzs/wCRnSwfjQ+obM8/wKmo+0f74LFi0iSDlixYiAj/2Q=="
+      class="card-img-top" alt="...">
+    <div class="card-body">
+      <h5 class="card-title">Card title</h5>
+      <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card's
+        content.</p>
+      <a href="#" class="btn btn-primary">Go somewhere</a>
+    </div>
+  </div>s
+
+  <h1 class="ms-5 text-primary">Usman</h1>
+  <button type="button" class="btn btn-warning">Click Me</button>
+
+  <!-- Accordian by Bootstrap -->
+  <div class="accordion" id="accordionExample">
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingOne">
+        <button style="color: black !important;" class="accordion-button text-warning" type="button"
+          data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+          Accordion Item #1
+        </button>
+      </h2>
+      <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne"
+        data-bs-parent="#accordionExample">
+        <div class="accordion-body">
+          <strong>This is the first item's accordion body.</strong> It is shown by default, until the collapse plugin
+          adds the appropriate classes that we use to style each element. These classes control the overall appearance,
+          as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or
+          overriding our default variables. It's also worth noting that just about any HTML can go within the
+          <code>.accordion-body</code>, though the transition does limit overflow.
+        </div>
+      </div>
+    </div>
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingTwo">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo"
+          aria-expanded="false" aria-controls="collapseTwo">
+          Accordion Item #2
+        </button>
+      </h2>
+      <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
+        data-bs-parent="#accordionExample">
+        <div class="accordion-body">
+          <strong>This is the second item's accordion body.</strong> It is hidden by default, until the collapse plugin
+          adds the appropriate classes that we use to style each element. These classes control the overall appearance,
+          as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or
+          overriding our default variables. It's also worth noting that just about any HTML can go within the
+          <code>.accordion-body</code>, though the transition does limit overflow.
+        </div>
+      </div>
+    </div>
+    <div class="accordion-item">
+      <h2 class="accordion-header" id="headingThree">
+        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+          data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+          Accordion Item #3
+        </button>
+      </h2>
+      <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
+        data-bs-parent="#accordionExample">
+        <div class="accordion-body">
+          <strong>This is the third item's accordion body.</strong> It is hidden by default, until the collapse plugin
+          adds the appropriate classes that we use to style each element. These classes control the overall appearance,
+          as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or
+          overriding our default variables. It's also worth noting that just about any HTML can go within the
+          <code>.accordion-body</code>, though the transition does limit overflow.
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+jjXkk+Q2h455rYXK/7HAuoJl+0I4"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
